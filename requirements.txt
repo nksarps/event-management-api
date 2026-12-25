@@ -1,0 +1,280 @@
+# Every Python package for the current API and the planned platform, pinned.
+# Install:  pip install -r requirements.txt
+# Python 3.10 to 3.13. Packages marked "(direct)" are the ones we use ourselves;
+# the others are pulled in by them.
+aiosmtpd==1.4.6
+    # via (direct)
+argon2-cffi==25.1.0
+    # via (direct)
+argon2-cffi-bindings==26.2.0
+    # via argon2-cffi
+asgiref==3.12.1 ; python_full_version < '3.11'
+    # via
+    #   channels
+    #   daphne
+    #   django
+    #   django-cors-headers
+asgiref==3.14.0 ; python_full_version >= '3.11'
+    # via
+    #   channels
+    #   daphne
+    #   django
+    #   django-cors-headers
+atpublic==8.0.1 ; python_full_version < '3.11'
+    # via aiosmtpd
+atpublic==9.0.0 ; python_full_version >= '3.11'
+    # via aiosmtpd
+attrs==26.1.0
+    # via
+    #   aiosmtpd
+    #   jsonschema
+    #   referencing
+    #   service-identity
+    #   twisted
+autobahn==24.4.2 ; python_full_version < '3.11'
+    # via daphne
+autobahn==25.12.2 ; python_full_version >= '3.11' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'
+    # via daphne
+autobahn==26.7.1 ; (python_full_version == '3.11.*' and platform_python_implementation != 'PyPy') or (python_full_version >= '3.11' and platform_python_implementation == 'PyPy' and sys_platform != 'win32')
+    # via daphne
+autobahn==26.12.1 ; python_full_version >= '3.12' and platform_python_implementation != 'PyPy'
+    # via daphne
+automat==25.4.16
+    # via twisted
+cbor2==6.3.0
+    # via
+    #   autobahn
+    #   webauthn
+certifi==2026.11.20
+    # via requests
+cffi==2.1.1
+    # via
+    #   argon2-cffi-bindings
+    #   autobahn
+    #   cryptography
+channels==4.3.2
+    # via (direct)
+charset-normalizer==3.5.3
+    # via
+    #   reportlab
+    #   requests
+colorama==0.4.6 ; sys_platform == 'win32'
+    # via pytest
+constantly==23.10.4
+    # via twisted
+coverage==7.16.2 ; python_full_version < '3.11'
+    # via pytest-cov
+coverage==7.18.0 ; python_full_version >= '3.11'
+    # via pytest-cov
+cryptography==51.0.1
+    # via
+    #   autobahn
+    #   pyopenssl
+    #   service-identity
+    #   webauthn
+daphne==4.2.3
+    # via (direct)
+django==4.2.30
+    # via
+    #   (direct)
+    #   channels
+    #   django-cors-headers
+    #   django-filter
+    #   djangorestframework
+    #   djangorestframework-simplejwt
+    #   drf-spectacular
+django-cors-headers==4.9.0
+    # via (direct)
+django-filter==25.1
+    # via (direct)
+djangorestframework==3.17.2
+    # via
+    #   (direct)
+    #   djangorestframework-simplejwt
+    #   drf-spectacular
+djangorestframework-simplejwt==5.5.1
+    # via (direct)
+drf-spectacular==0.30.0
+    # via (direct)
+exceptiongroup==1.3.2 ; python_full_version < '3.11'
+    # via pytest
+factory-boy==3.3.3
+    # via (direct)
+faker==40.83.0
+    # via factory-boy
+hyperlink==21.0.0
+    # via
+    #   autobahn
+    #   twisted
+icalendar==7.3.3
+    # via (direct)
+idna==3.22
+    # via
+    #   hyperlink
+    #   requests
+    #   twisted
+incremental==24.11.0
+    # via twisted
+inflection==0.5.1 ; python_full_version < '3.11'
+    # via drf-spectacular
+inflection==0.6.1 ; python_full_version >= '3.11'
+    # via drf-spectacular
+iniconfig==2.3.1
+    # via pytest
+jsonschema==4.26.0
+    # via drf-spectacular
+jsonschema-specifications==2025.9.1
+    # via jsonschema
+msgpack==1.2.4 ; python_full_version >= '3.11' and platform_python_implementation == 'CPython'
+    # via autobahn
+packaging==26.4
+    # via
+    #   incremental
+    #   pytest
+pillow==12.3.0 ; python_full_version < '3.11'
+    # via
+    #   (direct)
+    #   reportlab
+pillow==13.0.0 ; python_full_version >= '3.11'
+    # via
+    #   (direct)
+    #   reportlab
+pluggy==1.7.0
+    # via
+    #   pytest
+    #   pytest-cov
+psycopg==3.3.11
+    # via (direct)
+psycopg-binary==3.3.11 ; implementation_name != 'pypy'
+    # via psycopg
+py-ubjson==0.16.1 ; python_full_version >= '3.11' and platform_python_implementation == 'PyPy' and sys_platform == 'win32'
+    # via autobahn
+pyasn1==0.6.5
+    # via
+    #   pyasn1-modules
+    #   webauthn
+pyasn1-modules==0.4.2
+    # via webauthn
+pycparser==3.11 ; python_full_version < '3.11' and implementation_name != 'PyPy'
+    # via cffi
+pycparser==3.12 ; python_full_version >= '3.11' and implementation_name != 'PyPy'
+    # via cffi
+pygments==2.21.1
+    # via pytest
+pyjwt==2.15.1
+    # via djangorestframework-simplejwt
+pyopenssl==26.5.1
+    # via
+    #   twisted
+    #   webauthn
+pyotp==2.12.5
+    # via (direct)
+pytest==9.2.0
+    # via
+    #   (direct)
+    #   pytest-cov
+    #   pytest-django
+pytest-cov==7.1.0
+    # via (direct)
+pytest-django==4.14.0
+    # via (direct)
+python-dateutil==3.0.0 ; python_full_version < '3.11'
+    # via icalendar
+python-dateutil==4.0.0 ; python_full_version >= '3.11'
+    # via icalendar
+python-dotenv==1.2.4
+    # via (direct)
+pyyaml==6.0.5
+    # via drf-spectacular
+referencing==0.37.0
+    # via
+    #   jsonschema
+    #   jsonschema-specifications
+reportlab==5.1.0 ; python_full_version < '3.11'
+    # via (direct)
+reportlab==5.2.0 ; python_full_version >= '3.11'
+    # via (direct)
+requests==2.34.2
+    # via
+    #   (direct)
+    #   trycourier
+rpds-py==0.30.0 ; python_full_version < '3.11'
+    # via
+    #   jsonschema
+    #   referencing
+rpds-py==2026.9.1 ; python_full_version == '3.11.*'
+    # via
+    #   jsonschema
+    #   referencing
+rpds-py==2026.12.2 ; python_full_version >= '3.12'
+    # via
+    #   jsonschema
+    #   referencing
+ruff==0.17.8
+    # via (direct)
+segno==1.6.6
+    # via (direct)
+service-identity==26.1.0
+    # via twisted
+setuptools==84.2.1 ; python_full_version < '3.11'
+    # via autobahn
+six==1.17.0 ; python_full_version < '3.11'
+    # via python-dateutil
+sqlparse==0.6.1
+    # via django
+time-machine==3.5.1 ; python_full_version < '3.11'
+    # via (direct)
+time-machine==3.6.0 ; python_full_version >= '3.11'
+    # via (direct)
+tomli==2.5.0 ; python_full_version < '3.11'
+    # via
+    #   coverage
+    #   incremental
+    #   pytest
+trycourier==5.0.0
+    # via (direct)
+twisted==26.10.0
+    # via daphne
+txaio==25.9.2 ; python_full_version < '3.11'
+    # via autobahn
+txaio==26.11.1 ; python_full_version == '3.11.*'
+    # via autobahn
+txaio==26.12.1 ; python_full_version >= '3.12'
+    # via autobahn
+typing-extensions==4.16.0
+    # via
+    #   asgiref
+    #   cryptography
+    #   exceptiongroup
+    #   icalendar
+    #   psycopg
+    #   pyjwt
+    #   pyopenssl
+    #   referencing
+    #   twisted
+tzdata==2026.6
+    # via
+    #   (direct)
+    #   django
+    #   faker
+    #   icalendar
+    #   psycopg
+    #   python-dateutil
+u-msgpack-python==2.9.0 ; python_full_version >= '3.11' and platform_python_implementation != 'CPython'
+    # via autobahn
+ujson==6.1.0 ; python_full_version >= '3.11'
+    # via autobahn
+uritemplate==4.2.0
+    # via drf-spectacular
+urllib3==2.8.1
+    # via requests
+webauthn==3.1.0
+    # via (direct)
+websockets==16.1.1 ; python_full_version < '3.11'
+    # via (direct)
+websockets==17.4 ; python_full_version >= '3.11'
+    # via (direct)
+zope-interface==8.6 ; python_full_version < '3.11'
+    # via twisted
+zope-interface==8.7 ; python_full_version >= '3.11'
+    # via twisted
